@@ -1,0 +1,3 @@
+"""
+GreenWave AI Test Suite
+"""

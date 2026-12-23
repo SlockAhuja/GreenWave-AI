@@ -1,0 +1,24 @@
+# Dependencies & Builds
+node_modules/
+dist/
+dist-ssr/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Runtime data & uploads
+backend/data/uploads/
+backend/data/evidence/
+simulation/
+
+# Netlify local state
+.netlify
+
+# Firmware local Wi-Fi secrets (never commit)
+firmware/**/secrets.h
+secrets.h
